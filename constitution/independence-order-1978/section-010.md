@@ -1,0 +1,6 @@
+# Section 10
+## Public officers
+10.
+(1) Every person who immediately before the appointed day holds or is acting in a public office shall, as from that day, hold or act in that office or the corresponding public office established by the Constitution as if he had been appointed to do so in accordance with the provisions of the Constitution and shall be deemed to have taken any oaths required upon such appointment by any existing law: Provided that any person who under the existing Constitution or any existing law would have been required to vacate office at the expiration of any period or on the attainment of any age shall vacate his office under the Constitution upon the expiration of that period or upon the attainment of that age.
+(2) The provisions of this section shall be without prejudice to any powers conferred by or under the Constitution upon any person or authority to make provision for the abolition of offices and for the removal from office of persons holding or acting in any office.
+(3) For the purpose of administering the oaths to be taken by the first Governor-General under section 29 of the Constitution, the Chief Justice (or such other judge of the High Court or the Court of Appeal as the Chief Justice may have designated under that section) shall be deemed to have taken the oaths required by section 141 of the Constitution.

@@ -1,16 +1,15 @@
 """Check the transcriptions of United Kingdom instruments that legislation.gov.uk publishes only as page scans.
 
-The constitution names three such instruments (see each folder's README.md):
+Two such instruments named by the constitution are held (see each folder's README.md):
   constitution/independence-order-1978/             Solomon Islands Independence Order 1978 (S.I. 1978/783), the Order
                                                     whose Schedule is the Constitution: the Order's own sections 1-17.
-  foreign/united-kingdom/1889-interpretation-act/   Interpretation Act 1889 (52 & 53 Vict. c. 63), applied by s. 144(3).
   foreign/united-kingdom/1965-british-nationality-act/  British Nationality Act 1965 (c. 34), named in ss. 20(3)(c), 24(2).
 Their text was transcribed from the official scans (legislation.gov.uk, The National Archives) and is checked here
 against a fresh OCR of those scans, word by word (letters and digits, lower case; added '#' heading lines skipped).
 The differences printed should be OCR misreadings only.
 
 Run from the repository root:
-  python -X utf8 tools/constitution/ukscan.py [name ...]      names: order, ia1889, bna1965 (default: all)
+  python -X utf8 tools/constitution/ukscan.py [name ...]      names: order, bna1965 (default: all)
 Needs Python 3.10+, pypdfium2 and Tesseract (set TESSERACT to its path, TESSDATA_PREFIX for its data, if not on PATH).
 """
 import csv
@@ -26,9 +25,7 @@ import urllib.request
 
 SCANS = {
     'order': {'url': 'https://www.legislation.gov.uk/uksi/1978/783/pdfs/uksi_19780783_en.pdf',
-              'dir': 'constitution/independence-order-1978', 'pages': None, 'margin': None},
-    'ia1889': {'url': 'https://www.legislation.gov.uk/ukpga/Vict/52-53/63/pdfs/ukpga_18890063_en.pdf',
-               'dir': 'foreign/united-kingdom/1889-interpretation-act', 'pages': None, 'margin': 'outer'},
+              'dir': 'constitution/independence-order-1978', 'pages': (1, 6), 'margin': None},
     'bna1965': {'url': 'https://www.legislation.gov.uk/ukpga/1965/34/pdfs/ukpga_19650034_en.pdf',
                 'dir': 'foreign/united-kingdom/1965-british-nationality-act', 'pages': (1, 4), 'margin': 'outer'},
 }
