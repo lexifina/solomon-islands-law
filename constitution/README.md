@@ -1,6 +1,6 @@
 # The Constitution of Solomon Islands
 
-The Schedule to the Solomon Islands Independence Order 1978 (S.I. 1978/783), in force from 7 July 1978, and every later version recorded here. The current text is the reprint the Attorney-General publishes under the Legislation Act 2023 (<https://attorneygenerals.gov.sb/legislation/legislation-portal/>); see `git log -- constitution/` for the versions and the Acts that made each change.
+The Schedule to the Solomon Islands Independence Order 1978 (S.I. 1978/783), in force from 7 July 1978, and every later version recorded here. The current text is the reprint the Attorney-General publishes under the Legislation Act 2023 (<https://attorneygenerals.gov.sb/legislation/legislation-portal/>), as in force at 2024-02-05, with the later amendment under "Current version" below; see `git log -- constitution/` for the versions and the Acts that made each change.
 
 | File | Provision |
 | --- | --- |
@@ -160,3 +160,15 @@ The Schedule to the Solomon Islands Independence Order 1978 (S.I. 1978/783), in 
 | [schedule-1](schedule-1.md) | SCHEDULE 1 TO THE CONSTITUTION |
 | [schedule-2](schedule-2.md) | SCHEDULE 2 TO THE CONSTITUTION |
 | [schedule-3](schedule-3.md) | SCHEDULE 3 TO THE CONSTITUTION |
+
+## Current version
+
+As in force on 2024-11-05: the Attorney-General's reprint as in force at 2024-02-05, with section 61(6) to (18) inserted by the Constitution (Amendment) (Constituent Assembly) Act 2023 (No. 18 of 2023), in force on 2024-11-05 (Legal Notice No. 99 of 2024). In those subsections "Draft Constitution" means the Constitution of the Republic of Solomon Islands - Final Draft (sections 3 and 4 of the Act). The National Parliament's list of Acts for 2024 to 2026 holds no later Act altering the Constitution (checked 2026-12-10).
+
+| Source | Retrieved | sha256 |
+| --- | --- | --- |
+| [Reprint, version 11, as in force at 2024-02-05 (Attorney-General's Chambers)](https://attorneygenerals.gov.sb/legislation-dashboard/download-info/constitution-of-solomon-islands-1978-v11_as-at-050224/) | 2026-12-10 | `15ebab0609c8896975975a7d92bcfc6c1190f0cec7300199331d9cffa22f2982` |
+| [Constitution (Amendment) (Constituent Assembly) Act 2023, No. 18 of 2023 (National Parliament; a scan, section 5 transcribed in tools/constitution/act-2023-18-s5.txt)](https://parliament.gov.sb/business/acts/files/2023/Constitution_Amendment_Constituent_Assembly_Act_2023.pdf) | 2026-12-10 | `0b33adbebacf8d7edeb72572e46c36774cac27950fbb78398428f49802371121` |
+| [Legal Notice No. 99 of 2024, commencement notice (Gazette No. 164, Supplement No. 71, 5 November 2024)](https://attorneygenerals.gov.sb/legislation-dashboard/download-info/gaz-no-164-sup-no-71-tuesday-5th-november-2024/) | 2026-12-10 | `7c23c8047b9fc32e2476c3f63e87db2054b379952cff8afc9fd877a029152d8c` |
+
+`tools/constitution/append.py` recreates the commit for Act No. 18 of 2023 from these sources.
